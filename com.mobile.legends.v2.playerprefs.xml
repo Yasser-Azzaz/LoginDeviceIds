@@ -48,7 +48,7 @@
     <int name="mt-mesh-optimize" value="1561" />
     <long name="native_login_zone_id" value="4399" />
     <int name="Mode_Uninstall_Flag_360" value="0" />
-    <string name="JsonDeviceID">ae8f774d664af9244e6f84a26aa16394e55a0b0f2a4b149d561873e8-07b9-4aca-b14a-0348212ade0a</string>
+    <string name="JsonDeviceID">224a7567c1950b9e27210390eefc99579507e50c918a3941da0768a6-478c-470f-94e4-cc5f47da85b5</string>
     <int name="newcoldstart_cpp_use_local_server" value="9" />
     <int name="GPMEnableVirtualMemory" value="0" />
     <string name="4311_2215059866_ReportRaceLive_TotalResidenceTimeMS">0</string>
@@ -448,7 +448,7 @@
     <int name="Mode_Uninstall_Flag_2001" value="0" />
     <string name="8052_513972385_BattleUISetupConf__default">%7B%22__version%22%3A2%2C%22name%22%3A%22default%22%2C%22idx%22%3A1%2C%22panels%22%3A%7B%7D%7D</string>
     <string name="8052_513972385_Key_HerosLastBuyCache">81</string>
-    <string name="__Java_JsonDeviceID__">ae8f774d664af9244e6f84a26aa16394e55a0b0f2a4b149d561873e8-07b9-4aca-b14a-0348212ade0a</string>
+    <string name="__Java_JsonDeviceID__">224a7567c1950b9e27210390eefc99579507e50c918a3941da0768a6-478c-470f-94e4-cc5f47da85b5</string>
     <int name="EmojiTips" value="1" />
     <string name="8052_513972385_FriendFollowTips_Followed_SaveListKey">453503807_2347%2C454163630_2353%2C369492128_2355%2C464525994_2366%2C464558195_2396%2C465835767_2406%2C477862610_2432%2C484028249_2474%2C486518888_2474%2C408532574_2484%2C108158675_2544%2C146031824_2735%2C508838541_8036%2C514404802_8052%2C514474382_8052%2C514333108_8056%2C513830743_8061%2C515161154_8069%2C524942906_8089%2C438493154_8249%2C564473306_8261%2C395808952_9816%2C401535184_9854%2C438493154_9999%2C</string>
     <int name="_UpdateFileValidCheck_Result_" value="1" />
