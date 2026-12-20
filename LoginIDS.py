@@ -15,7 +15,7 @@ XML_FILENAME = "com.mobile.legends.v2.playerprefs.xml"
 XML_PATH = f"/data/data/{PACKAGE_NAME}/shared_prefs/{XML_FILENAME}"
 TEMP_XML_FILE = XML_FILENAME
 
-EMU_SS_PATH = os.path.expanduser(r"~\AppData\Roaming\XuanZhi9\XuanZhi9\Pictures")
+EMU_SS_PATH = os.path.expanduser(r"~\Documents\XuanZhi\Pictures")
 PHONE_SS_PATH = os.path.expanduser(r"~\Desktop\MlbbDeviceIdsSceenShots")
 
 BAD_IMAGES_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bad_images")
